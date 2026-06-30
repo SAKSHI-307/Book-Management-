@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: #172033;
+    background:
+      radial-gradient(circle at top left, rgba(20, 184, 166, 0.16), transparent 34rem),
+      radial-gradient(circle at bottom right, rgba(244, 114, 182, 0.12), transparent 30rem),
+      linear-gradient(135deg, #f8fafc 0%, #eef4ff 48%, #fff7ed 100%);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  button,
+  a,
+  input {
+    transition: all 180ms ease;
+  }
+
+  input {
+    outline: none;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply min-h-screen w-full px-4 py-6 sm:px-6 lg:px-10;
+  }
+
+  .content-shell {
+    @apply mx-auto w-full max-w-6xl;
+  }
+
+  .page-header {
+    @apply mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between;
+  }
+
+  .page-title {
+    @apply text-3xl font-bold tracking-normal text-slate-900 sm:text-4xl;
+  }
+
+  .page-kicker {
+    @apply mt-1 text-sm font-medium uppercase tracking-wider text-teal-700;
+  }
+
+  .glass-panel {
+    @apply rounded-2xl border border-white/70 bg-white/85 shadow-xl shadow-slate-200/70 backdrop-blur;
+  }
+
+  .view-toggle {
+    @apply inline-flex rounded-full border border-slate-200 bg-white/80 p-1 shadow-sm;
+  }
+
+  .toggle-button {
+    @apply rounded-full px-5 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-900;
+  }
+
+  .toggle-button-active {
+    @apply bg-slate-900 text-white shadow-md shadow-slate-300 hover:bg-slate-800 hover:text-white;
+  }
+
+  .icon-button {
+    @apply inline-flex h-11 w-11 items-center justify-center rounded-full bg-slate-900 text-white shadow-lg shadow-slate-300 hover:-translate-y-0.5 hover:bg-teal-700;
+  }
+
+  .table-wrap {
+    @apply overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-200/70;
+  }
+
+  .book-table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+
+  .book-table th {
+    @apply bg-slate-900 px-4 py-4 text-xs font-bold uppercase tracking-wider text-white;
+  }
+
+  .book-table td {
+    @apply border-t border-slate-100 px-4 py-4 text-slate-700;
+  }
+
+  .book-table tbody tr {
+    @apply hover:bg-teal-50/70;
+  }
+
+  .book-card {
+    @apply relative m-3 min-h-56 overflow-hidden rounded-2xl border border-slate-200 bg-white p-5 shadow-lg shadow-slate-200/70 hover:-translate-y-1 hover:shadow-2xl hover:shadow-slate-300/70;
+  }
+
+  .year-pill {
+    @apply rounded-full bg-rose-100 px-3 py-1 text-xs font-bold text-rose-700;
+  }
+
+  .muted-id {
+    @apply max-w-full truncate text-xs font-medium text-slate-400;
+  }
+
+  .card-row {
+    @apply flex items-center gap-3 py-2 text-slate-800;
+  }
+
+  .action-row {
+    @apply mt-5 flex items-center justify-between rounded-xl bg-slate-50 px-4 py-3;
+  }
+
+  .form-panel {
+    @apply mx-auto w-full max-w-2xl rounded-2xl border border-white/80 bg-white/90 p-6 shadow-xl shadow-slate-200/70 backdrop-blur sm:p-8;
+  }
+
+  .form-label {
+    @apply mb-2 block text-sm font-bold uppercase tracking-wider text-slate-500;
+  }
+
+  .form-input {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-slate-900 shadow-sm focus:border-teal-500 focus:ring-4 focus:ring-teal-100;
+  }
+
+  .primary-button {
+    @apply mt-4 w-full rounded-xl bg-slate-900 px-5 py-3 font-bold text-white shadow-lg shadow-slate-300 hover:-translate-y-0.5 hover:bg-teal-700;
+  }
+
+  .danger-button {
+    @apply mt-6 rounded-xl bg-rose-600 px-8 py-3 font-bold text-white shadow-lg shadow-rose-200 hover:-translate-y-0.5 hover:bg-rose-700;
+  }
+
+  .detail-panel {
+    @apply w-full max-w-3xl rounded-2xl border border-white/80 bg-white/90 p-6 shadow-xl shadow-slate-200/70 backdrop-blur;
+  }
+
+  .detail-row {
+    @apply grid gap-1 border-b border-slate-100 py-4 sm:grid-cols-[180px_1fr] sm:gap-6;
+  }
+
+  .detail-label {
+    @apply text-sm font-bold uppercase tracking-wider text-slate-500;
+  }
+
+  .detail-value {
+    @apply break-words text-slate-900;
+  }
+}
